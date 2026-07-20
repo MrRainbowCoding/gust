@@ -1,5 +1,7 @@
 # rammerhead
 
+!! ARCHIVED! DO NOT FORK OR USE, NOT WORKING ON INTENDED PLATFORMS LIKE VERCEL. INSTEAD, USE THE UPDATED REPO: https://github.com/binary-person/rammerhead !!
+
 > proxy based on testcafe-hammerhead (password is `sharkie4life`)
 
 Demo link: https://demo-opensource.rammerhead.org
